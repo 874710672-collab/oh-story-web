@@ -1,0 +1,25 @@
+{
+  "name": "OH STORY 写作台",
+  "short_name": "OH STORY",
+  "description": "网文写作工作台（本地静态预览，只读）",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#faf5ea",
+  "theme_color": "#081431",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
